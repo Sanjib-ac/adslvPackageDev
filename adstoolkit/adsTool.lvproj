@@ -24,6 +24,7 @@
 		<Item Name="mainOCRV2.vi" Type="VI" URL="../mainOCRV2.vi"/>
 		<Item Name="test-Array.vi" Type="VI" URL="../test-Array.vi"/>
 		<Item Name="testBatchDetection.vi" Type="VI" URL="../testBatchDetection.vi"/>
+		<Item Name="testBatchDetection_tub.vi" Type="VI" URL="../testBatchDetection_tub.vi"/>
 		<Item Name="Dependencies" Type="Dependencies"/>
 		<Item Name="Build Specifications" Type="Build"/>
 	</Item>
